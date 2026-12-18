@@ -44,3 +44,11 @@ frontend/dist/
 ### Local uploads & temp files ###
 uploads/
 ~$*
+
+### Local AI tools & scratch files ###
+.agents/
+.claude/
+.junie/
+skills-lock.json
+design-demo/
+QuanAo_TienDoDuAn.xlsx
